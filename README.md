@@ -28,6 +28,6 @@ Previously released versions of the dataset remain subject to their original CC 
 
 ---
 
-Maintained by Betline, owned and operated by ZEVGOSA, a Proudly South African member (C06092).
+Maintained by Betline, owned and operated by [ZEVGOSA](https://zevgosa.co.za/), a Proudly South African member (C06092).
 
 **Honesty • Transparency • Accountability**
